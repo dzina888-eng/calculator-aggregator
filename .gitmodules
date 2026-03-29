@@ -1,0 +1,6 @@
+[submodule "modules/ui"]
+	path = modules/ui
+	url = https://github.com/dzina888-eng/module-ui.git
+[submodule "modules/storage"]
+	path = modules/storage
+	url = https://github.com/dzina888-eng/module-storage.git
